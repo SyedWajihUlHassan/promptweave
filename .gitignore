@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build output
+out/
+dist/
+release/
+.vite/
+
+# Logs & debug
+*.log
+npm-debug.log*
+
+# Secrets / local config (keys live in the OS user-data dir, never here — but just in case)
+.env
+.env.*
+*.enc
+.claude/settings.local.json
+
+# OS cruft
+.DS_Store
+Thumbs.db
